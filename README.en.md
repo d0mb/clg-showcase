@@ -4,7 +4,7 @@
 
 > This repository is a **showcase** of my work on CLG. The code is private; this page covers the problem, the architecture and the technical decisions, with no source code and no data.
 
-**Product:** https://ciclologico.com.br · **My role:** lead developer, AI and back end. I was hired to plan and build the product. The idea belongs to the partners of Ciclo Lógico; all the development is mine, and I am the author of every commit in the production repository. · **Period:** January 2026 to present · **Author of this showcase:** [Helder Dombroski](https://www.linkedin.com/in/helder-dombroski-1b61a237/)
+**Product:** https://ciclologico.com.br · **My role:** lead developer, AI and back end. I was hired to plan and build the product. The idea belongs to the partners of Ciclo Lógico; all the development is mine, and I am the author of every commit in the production repository. · **Period:** January 2026 to present · **Author of this showcase:** [Helder Dombroski](https://www.linkedin.com/in/helder-dombroski/)
 
 ## The problem
 
@@ -86,5 +86,5 @@ The path of a question: the message reaches FastAPI; the agent sends the LLM the
 ## Contact
 
 - Email: helderd@gmail.com
-- LinkedIn: https://www.linkedin.com/in/helder-dombroski-1b61a237/
+- LinkedIn: https://www.linkedin.com/in/helder-dombroski/
 - GitHub: https://github.com/d0mb

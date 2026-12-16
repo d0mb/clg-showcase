@@ -4,7 +4,7 @@
 
 > Este repositório é uma **vitrine** do meu trabalho no CLG. O código é privado; aqui estão o problema, a arquitetura e as decisões técnicas, sem código-fonte e sem dados.
 
-**Produto:** https://ciclologico.com.br · **Meu papel:** desenvolvedor líder, IA e back-end. Fui contratado para planejar e desenvolver o produto. A ideia é dos sócios da Ciclo Lógico; o desenvolvimento é todo meu, e sou o autor de todos os commits do repositório de produção. · **Período:** janeiro de 2026 até hoje · **Autor desta vitrine:** [Helder Dombroski](https://www.linkedin.com/in/helder-dombroski-1b61a237/)
+**Produto:** https://ciclologico.com.br · **Meu papel:** desenvolvedor líder, IA e back-end. Fui contratado para planejar e desenvolver o produto. A ideia é dos sócios da Ciclo Lógico; o desenvolvimento é todo meu, e sou o autor de todos os commits do repositório de produção. · **Período:** janeiro de 2026 até hoje · **Autor desta vitrine:** [Helder Dombroski](https://www.linkedin.com/in/helder-dombroski/)
 
 ## O problema
 
@@ -86,5 +86,5 @@ O caminho de uma pergunta: a mensagem chega ao FastAPI; o agente envia ao LLM a 
 ## Contato
 
 - E-mail: helderd@gmail.com
-- LinkedIn: https://www.linkedin.com/in/helder-dombroski-1b61a237/
+- LinkedIn: https://www.linkedin.com/in/helder-dombroski/
 - GitHub: https://github.com/d0mb
